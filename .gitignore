@@ -1,0 +1,38 @@
+# Test exports
+exports/
+out/
+output/
+
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+ehthumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.tox/
+.coverage
+.pytest_cache/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+*.db*
+*.pb
+*.jsonl
